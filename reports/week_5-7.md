@@ -9,7 +9,7 @@
 - 2 × ADALM-PLUTO (PlutoSDR), каждая подключена к своему ноутбуку по USB;
 - SoapySDR с драйвером `plutosdr`, режим `direct`, метки времени каждые 1920 сэмплов (`timestamp_every = 1920`), формат сэмплов CS16;
 - программа на C/C++ (`src/main.cpp`); приёмная сторона запускалась на MacBook Air (macOS);
-- Python 3 (numpy, matplotlib) для построения графиков (`scripts/plot_txdata.py`).
+- Python 3 (numpy, matplotlib) для построения графиков (`scripts/txdata.py`).
 
 ## 3. Схема эксперимента
 
